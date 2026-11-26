@@ -1,0 +1,10 @@
+:root{--bg:#050505;--fg:#E8E4DA;--dim:#8A867E;--faint:#3A3936;--red:#9E1F1F}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 Menlo,Consolas,monospace}
+main{max-width:640px;margin:0 auto;padding:64px 16px 80px}
+h1{font:300 32px/1.2 Georgia,serif;letter-spacing:.32em;margin:0 0 6px}
+h2{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin:40px 0 8px;font-weight:400}
+.sub{color:var(--dim);font-size:12px;letter-spacing:.2em;margin:0 0 40px}
+a{color:var(--fg)}a:hover{color:var(--dim)}
+.card{border:1px solid var(--faint);padding:16px 20px}
+footer{margin-top:64px;color:var(--dim);font-size:12px}
