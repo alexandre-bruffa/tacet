@@ -8,13 +8,17 @@
 <title>·</title>
 <style>
 html,body{margin:0;height:100%;background:#fff;color:#fff}
-body{display:flex;align-items:center;justify-content:center;font:200 64px/1 Menlo,monospace;letter-spacing:.2em}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;font:200 64px/1 Menlo,monospace;letter-spacing:.2em}
 .c{visibility:hidden}
-@media (prefers-color-scheme: dark){html,body{background:#050505;color:#E8E4DA}.c{visibility:visible}}
+/* Level 53: a word the colour of the page. Press and hold under the code: the selection shows it, and Copy takes it. */
+.v{margin-top:56px;padding:12px 24px;font-size:30px;color:#fff;-webkit-user-select:text;user-select:text}
+.v::selection{background:#E8E4DA;color:#050505}
+@media (prefers-color-scheme: dark){html,body{background:#050505;color:#E8E4DA}.c{visibility:visible}.v{color:#050505}}
 </style>
 </head>
 <body>
 <!-- it listens when you don't. it is a vigil. -->
 <div class="c">0377</div>
+<div class="v">vigil</div>
 </body>
 </html>
